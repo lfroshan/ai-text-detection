@@ -1,0 +1,17 @@
+AI-Generated Text Indicators
+
+Common characteristics of AI-generated text:
+- Repetitive sentence structures and patterns
+- Overly formal tone in casual contexts  
+- Lack of personal anecdotes or specific details
+- Generic examples and explanations
+- Consistent grammar and punctuation without typical human errors
+- Balanced and neutral viewpoints on controversial topics
+- Smooth transitions between ideas without logical gaps
+- Overuse of certain transitional phrases like "furthermore," "moreover," "in addition"
+- Tendency to list items in numbered or bulleted format
+- Lack of colloquialisms, slang, or region-specific language
+- Absence of emotional depth or personal investment in the topic
+- Perfect spelling and grammar throughout
+- Consistent vocabulary level without variation
+- Generic conclusions that summarize main points mechanically
